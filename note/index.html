@@ -1,3 +1,13 @@
+Powershell prompt
+<pre>
+    # edit ~\Documents\PowerShell\Microsoft.PowerShell_profile.ps1
+    function prompt {
+        Write-Host "$(Get-Location)"
+        return ">"
+    }
+    Set-PSReadLineKeyHandler -Chord "Ctrl+RightArrow" -Function AcceptNextSuggestionWord
+</pre>
+
 WSL --install fails with Forbidden (403)
 <pre>
     # Edit .wslconfig at C:/User/username/
